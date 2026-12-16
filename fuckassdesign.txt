@@ -267,3 +267,6 @@ HEX mnemonic [format]
 15 THROW [A]
   throw R[A]
   im great at explaining
+16 NEG [AB]
+  guess the reason why its the 22nd
+  R[A] = -R[B]
