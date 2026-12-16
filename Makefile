@@ -68,6 +68,7 @@ test:
 
 clean:
 	$(RM) -r -- "$(BASE_OBJ_DIR)" "$(BASE_BIN_DIR)"
+	$(MAKE) -C tests clean
 
 -include $(DEPS)
 
