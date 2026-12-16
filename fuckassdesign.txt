@@ -295,7 +295,7 @@ an instruction format doesnt control whether an operand is signed or unsigned th
 1. ABC: `[8 C] [8 B] [8 A] [8 OP]` + AB, A
 2. ABd: `[16 Bd LE] [8 A] [8 OP]` + Bd
 3. At: `[24 At LE] [8 OP]`
-4. ABCDq: `[8 C] [8 B] [8 A] [8 OP]` (first word), `[32 Dq LE]` (second word) + ABDq, ADq
+4. ABCDq: `[8 C] [8 B] [8 A] [8 OP]` (first word), `[32 Dq LE]` (second word) + ABDq, ADq, Dq
 5. ABdCq: `[16 Bd LE] [8 A] [8 OP]` (first word), `[32 Cq LE]` (second word) + BdCq
 6. AtCq: `[24 At LE] [8 OP]` (first word), `[32 Cq LE]` (second word)
 7. NA: `[24 unused] [8 OP]`
