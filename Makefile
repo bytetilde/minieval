@@ -15,6 +15,7 @@ BIN_DIR := $(BASE_BIN_DIR)/$(MODE)
 CPPFLAGS := -I$(INC_DIR)
 CFLAGS := -pipe -Wall -Wextra -std=gnu17
 LDFLAGS := -fuse-ld=lld
+LDLIBS += -lm
 
 SANITIZERS := -fsanitize=address,undefined,leak
 RELEASE_FLAGS := -O3 -flto=thin

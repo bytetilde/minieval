@@ -22,7 +22,7 @@ AlignConsecutiveDeclarations: false
 AlignTrailingComments: true
 IndentCaseLabels: true
 MaxEmptyLinesToKeep: 1
-ReflowComments: false
+ReflowComments: true
 SortIncludes: true
 IncludeBlocks: Preserve
 ColumnLimit: 100

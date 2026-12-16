@@ -38,7 +38,6 @@ int arithmetic wraps
   INT64_MIN // -1 = INT64_MIN
   INT64_MIN % -1 = 0
 float is IEEE 754
-  rounding mode is round-to-nearest ties-to-even
   1. / 0. = inf
   0. / 0. = nan
   1. % 0. = nan
